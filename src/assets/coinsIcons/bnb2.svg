@@ -1,0 +1,27 @@
+<svg width="66" height="65" viewBox="0 0 66 65" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_dd_54_750)">
+<path d="M1 32C1 14.3269 15.3269 0 33 0C50.6731 0 65 14.3269 65 32C65 49.6731 50.6731 64 33 64C15.3269 64 1 49.6731 1 32Z" fill="#09090B"/>
+<path d="M33 17L24 26L27 29L33 23L39 29L42 26L33 17Z" stroke="#FF9F0A" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M33 47L24 38L27 35L33 41L39 35L42 38L33 47Z" stroke="#FF9F0A" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M44.6778 28.5529L41.2837 31.947L44.6778 35.3411L48.0719 31.947L44.6778 28.5529Z" stroke="#FF9F0A" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21.4278 28.5527L18.0338 31.9468L21.4278 35.3409L24.8219 31.9468L21.4278 28.5527Z" stroke="#FF9F0A" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32.8936 28.2877L29.1813 32L32.8936 35.7123L36.6059 32L32.8936 28.2877Z" stroke="#FF9F0A" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<filter id="filter0_dd_54_750" x="0" y="-1" width="66" height="66" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_54_750"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="1" operator="dilate" in="SourceAlpha" result="effect2_dropShadow_54_750"/>
+<feOffset/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.956863 0 0 0 0 0.956863 0 0 0 0 0.960784 0 0 0 0.1 0"/>
+<feBlend mode="normal" in2="effect1_dropShadow_54_750" result="effect2_dropShadow_54_750"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_54_750" result="shape"/>
+</filter>
+</defs>
+</svg>

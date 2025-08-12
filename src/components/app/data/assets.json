@@ -1,0 +1,105 @@
+[
+  {
+    "id": 1,
+    "name": "BITCOIN",
+    "price": "$90,000",
+    "ticker": "BTC",
+    "volume": "$103,400,100",
+    "hrsChange": 4.9,
+    "balance": 0.07,
+    "image": "BTC.svg",
+    "network": { "BTC": "BTC" }
+  },
+  {
+    "id": 2,
+    "name": "ETHEREUM",
+    "price": "$3,000",
+    "ticker": "ETH",
+    "volume": "$98,400,100",
+    "hrsChange": 9.1,
+    "balance": 2.07,
+    "image": "ETH.svg",
+    "network": {
+      "ETH": "Ethereum (ERC20)",
+      "ARB": "Arbitrum One",
+      "BSC": "BSC(BEP20)"
+    }
+  },
+  {
+    "id": 3,
+    "name": "ATOM",
+    "price": "$30",
+    "ticker": "ATOM",
+    "volume": "$30,400,100",
+    "hrsChange": -2.4,
+    "balance": 10.07,
+    "image": "ATOM.svg",
+    "network": { "ATOM": "ATOM" }
+  },
+  {
+    "id": 4,
+    "name": "DOGE COIN",
+    "price": "$20",
+    "ticker": "DOGE",
+    "volume": "$100,400,100",
+    "hrsChange": -8.2,
+    "balance": 1000.07,
+    "image": "DOGE.svg",
+    "network": { "DOGE": "Dogecoin" }
+  },
+  {
+    "id": 5,
+    "name": "MANA",
+    "price": "$50",
+    "ticker": "MANA",
+    "volume": "$173,400,100",
+    "hrsChange": 12.0,
+    "balance": 20.3,
+    "image": "MANA.svg",
+    "network": { "ETH": "Ethereum (ERC20)" }
+  },
+  {
+    "id": 6,
+    "name": "COMPOUND",
+    "price": "$15",
+    "ticker": "COMP",
+    "volume": "$65,400,100",
+    "hrsChange": -9.1,
+    "balance": 30.0,
+    "image": "COMP.svg",
+    "network": { "ETH": "Ethereum (ERC20)" }
+  },
+  {
+    "id": 7,
+    "name": "UMA",
+    "price": "$12.3",
+    "ticker": "UMA",
+    "volume": "$33,540,110",
+    "hrsChange": -14.9,
+    "balance": 20.34,
+    "image": "UMA.svg",
+    "network": { "ETH": "Ethereum (ERC20)" }
+  },
+  {
+    "id": 8,
+    "name": "FTX TOKEN",
+    "price": "$120",
+    "ticker": "FTT",
+    "volume": "$93,300,100",
+    "hrsChange": 2.34,
+    "balance": 0,
+    "image": "FTT.svg",
+    "network": { "ETH": "Ethereum (ERC20)" }
+  },
+  {
+    "id": 9,
+    "name": "POLKADOT",
+    "ticker": "DOT",
+    "volume": "$76,430,983",
+    "hrsChange": -3.23,
+    "balance": 0.2,
+    "price": "$20",
+    "image": "DOT.svg",
+    "network": { "POLKADOT": "DOT" }
+  }
+]

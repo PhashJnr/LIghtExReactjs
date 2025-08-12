@@ -1,0 +1,57 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.btnGradientBorder {
+  position: relative;
+  border-radius: 32px;
+  padding: 1px;
+}
+
+.btnGradientBorder::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(to right, #ff105f, #ffad06);
+  border-radius: 34px;
+  z-index: -1;
+}
+
+.accordionTextRotate {
+  transform: rotate(90deg);
+  display: inline-block;
+  color: #edd4ff;
+  font: 24px;
+}
+
+.footerBorder {
+  border-image: linear-gradient(to right, #1d0d2a, #652d90) 1;
+}
+
+.gradient-border {
+  position: relative;
+  background: transparent; /* Transparent inner background */
+  border-radius: 2rem; /* Matches rounded-[32px] */
+}
+
+.gradient-border::before {
+  content: "";
+  position: absolute;
+  inset: -4px; /* Creates a 4px border */
+  background: linear-gradient(94.36deg, #1d0d2a 35.32%, #652d90 142.48%);
+  border-radius: 2.25rem; /* Slightly larger to account for border (2rem + 4px) */
+  z-index: -1;
+}

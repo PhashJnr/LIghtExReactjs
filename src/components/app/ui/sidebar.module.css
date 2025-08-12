@@ -1,0 +1,10 @@
+.sidebar a:global(.active) {
+  background-color: #652d90 !important;
+  color: #fff !important;
+  border-radius: 100px !important;
+}
+
+.sidebar a:global(.active) img {
+  /* filter: invert(1); */
+  filter: brightness(0) invert(1) !important;
+}

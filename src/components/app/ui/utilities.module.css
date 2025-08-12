@@ -1,0 +1,5 @@
+.utilitiesNav a:global(.active) {
+  background-color: #edd4ff !important;
+  /* color: #fff !important; */
+  border-radius: 12px !important;
+}

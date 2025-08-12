@@ -1,0 +1,16 @@
+.selectWithdrawType a:global(.active) {
+  background-color: #652d90 !important;
+  color: #fff !important;
+  border-radius: 100px !important;
+  border: none;
+}
+
+/* .selectWithdrawType {
+  color: #652d90;
+  border: #652d90;
+} */
+
+.selectWithdrawType a:global(.active) img {
+  /* filter: invert(1); */
+  filter: brightness(0) invert(1) !important;
+}
